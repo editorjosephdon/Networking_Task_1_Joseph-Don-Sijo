@@ -1,0 +1,7 @@
+Part A: Network Information
+
+1. Hostname (Device Name): LAPTOP-ETU13BLI
+2. IPv4 Address:  192.___.____.__
+3. MAC Address:_________________
+4. Default Gateway: fe80:___:____:___:___:___:__:___
+5. DNS Server:

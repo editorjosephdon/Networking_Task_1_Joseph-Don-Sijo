@@ -1,0 +1,20 @@
+Part B: Basic Networking Concepts
+
+1. IP Address (Internet Protocol Address)
+An IP address is the logical address assigned to every device connected to a computer network. It is used to identify the device and route data to and from it. Because it is assigned by the network you connect to, your device's IP address changes when you move from your home Wi-Fi to a campus or cafe network.
+
+2. MAC Address (Media Access Control Address)
+A MAC address is the physical hardware address permanently burned into a device’s Network Interface Card (NIC) by the manufacturer. It acts as a unique, unchangeable fingerprint for your Wi-Fi or Ethernet adapter. While IP addresses are used to route data across the internet, MAC addresses are used to deliver data on the immediate local network.
+
+3. Default Gateway
+The default gateway is the exit door of your local network, which is almost always your router. When your computer needs to send data to an IP address that is not on your local network (like a web server for an application), it forwards that traffic to the default gateway, which then handles routing it out to the wider internet.
+
+4. DNS (Domain Name System)
+DNS is the internet's phonebook. Computers communicate using numbers (IP addresses), but humans use words (like github.com). DNS translates human-readable domain names into the machine-readable IP addresses required to locate servers and route traffic. Without DNS, you would have to memorize the exact IP address of every website or database you wanted to access.
+
+5. Public IP vs. Private IP
+Private IP Address: This is the local address assigned to your device by your router (e.g., 192.168.1.5 or 10.0.0.2). It is only unique within your specific local network. Devices outside your home or office cannot reach this address directly.
+
+Public IP Address: This is the globally unique address assigned to your router by your Internet Service Provider (ISP). It is the single address that faces the entire internet.
+
+How they work together: When you send a request out to the internet, your router uses a process called NAT (Network Address Translation) to swap your device's Private IP with the router's Public IP. To the outside world, all traffic from your local network appears to come from that single Public IP.
